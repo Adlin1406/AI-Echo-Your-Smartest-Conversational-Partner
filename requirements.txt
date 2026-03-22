@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+nltk
+openpyxl
+streamlit
+matplotlib
+seaborn
+wordcloud
